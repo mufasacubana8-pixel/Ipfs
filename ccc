@@ -1,0 +1,39 @@
+class ccc {
+import (ID, Found) from 'react' 
+import <stdio.h>
+import <stdlib.h>
+import <iostream>
+master()
+[
+  {
+    "ID": "12D3KooWG8W4WDi3Jk8Es91Wv4paeDoEn18ou7E38U9yqayb6pNx",
+    "ConnectionError": "failed to dial: failed to dial 12D3KooWG8W4WDi3Jk8Es91Wv4paeDoEn18ou7E38U9yqayb6pNx: no addresses",
+    "Addrs": null,
+    "ConnectionMaddrs": null,
+    "DataAvailableOverBitswap": {
+      "Enabled": true,
+      "Duration": 0,
+      "Found": false,
+      "Responded": false,
+      "Error": ""
+    },
+    "DataAvailableOverHTTP": {
+      "Enabled": false,
+      "Duration": 0,
+      "Endpoints": null,
+      "Connected": true,
+      "Requested": true,
+      "Found": false,
+      "Error": ""
+    },
+    "Source": "Amino DHT",
+    "AgentVersion": ""
+  }
+]
+{
+print ("https://www.facebook.com/share/1FVzmfXGsD/");
+scan ("https://www.facebook.com/share/1FVzmfXGsD/");
+}
+else
+return("request":);
+}
